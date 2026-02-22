@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"tarea_3_ed","l":"CCuenta"},{"p":"tarea_3_ed","l":"main"}];updateSearchResults();
